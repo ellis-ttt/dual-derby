@@ -1,0 +1,11 @@
+package dualderby
+authors = "me"
+
+-- the Idris2 version required (e.g. langversion >= 0.5.1)
+langversion >= 0.5.1
+depends = offler
+
+modules = Main
+main = Main
+executable = dualderby
+-- prebuild = ""
